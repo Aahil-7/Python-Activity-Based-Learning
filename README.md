@@ -1,4 +1,6 @@
-Name :DONDAPATI AAHIL SECTION:1 ROLL NUMBER:26000478 BRANCH :CSE CASE STUDIES: Attendance Recovery Computation 12
+Name :DONDAPATI AAHIL SECTION:1 ROLL NUMBER:26000478 BRANCH :CSE 
+
+CASE STUDIES: Attendance Recovery Computation 12
 
 ATM Transaction Sequence Simulation 13
 
